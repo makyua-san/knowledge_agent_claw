@@ -1,0 +1,66 @@
+{
+  "triage_inbox": {
+    "max_steps": 4,
+    "max_tool_calls": 0,
+    "max_seconds": 30,
+    "max_budget_usd": 0.03,
+    "model": "sonnet",
+    "max_events": 5
+  },
+  "extract_claims": {
+    "max_steps": 6,
+    "max_tool_calls": 0,
+    "max_seconds": 40,
+    "max_budget_usd": 0.05,
+    "model": "sonnet",
+    "max_events": 15
+  },
+  "link_pass": {
+    "max_steps": 8,
+    "max_tool_calls": 0,
+    "max_seconds": 50,
+    "max_budget_usd": 0.05,
+    "model": "sonnet",
+    "max_events": 20
+  },
+  "summarize_thread": {
+    "max_steps": 4,
+    "max_tool_calls": 0,
+    "max_seconds": 30,
+    "max_budget_usd": 0.03,
+    "model": "sonnet",
+    "max_events": 3
+  },
+  "research_digest": {
+    "max_steps": 6,
+    "max_tool_calls": 3,
+    "max_seconds": 90,
+    "max_budget_usd": 0.20,
+    "model": "sonnet",
+    "max_events": 10
+  },
+  "policy_propose": {
+    "max_steps": 6,
+    "max_tool_calls": 0,
+    "max_seconds": 60,
+    "max_budget_usd": 0.10,
+    "model": "opus",
+    "max_events": 3
+  },
+  "projection_update": {
+    "max_steps": 4,
+    "max_tool_calls": 0,
+    "max_seconds": 30,
+    "max_budget_usd": 0.03,
+    "model": "sonnet",
+    "max_events": 5
+  },
+  "apply_corrections": {
+    "max_steps": 6,
+    "max_tool_calls": 2,
+    "max_seconds": 60,
+    "max_budget_usd": 0.10,
+    "model": "sonnet",
+    "max_events": 10
+  }
+}

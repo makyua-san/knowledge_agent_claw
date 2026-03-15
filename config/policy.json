@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "rules": {
+    "agent_cannot_approve": {
+      "description": "Runner (Claude Code) は approval イベントを生成してはならない",
+      "blocked_event_types": ["approval"],
+      "applies_to": "agent"
+    },
+    "fact_requires_source": {
+      "description": "fact 型の Claim には必ず source_id が必要",
+      "applies_to": "extract",
+      "condition": "claim_type === 'fact' && !source_id"
+    },
+    "respect_do_not_touch": {
+      "description": "doNotTouchDomains に該当するコンテンツは処理対象外",
+      "applies_to": "all",
+      "source": "sync_state.constraints.doNotTouchDomains"
+    }
+  },
+  "output_format": {
+    "required_fields": ["step_logs", "emit_events", "self_check"],
+    "max_retries_before_skip": 3
+  }
+}
